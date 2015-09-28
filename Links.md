@@ -7,7 +7,6 @@
 * 
 * 
 * 
-* https://github.com/dpwe/audfprint - music detection
 * http://blog.bjornroche.com/2012/07/frequency-detection-using-fft-aka-pitch.html
 * http://www.relisoft.com/science/physics/sound.html
 * http://sourceforge.net/projects/audacity/
