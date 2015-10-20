@@ -1,7 +1,7 @@
 # Test Cases and Results
 
 ## Test DataBases
-Stored in databases
+Stored in databases catalog
 * DBallCars.pklz
 * DBaudiA4.pklz
 * DBaudiB4.pklz
