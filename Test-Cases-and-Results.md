@@ -18,4 +18,11 @@ Stored in databases catalog
 ***
 
 ## Test's
-1. 
+1. DBaudiA4.pklz match audiA4.mp3
+2. Patikrinti kiekvienos atskiros mašinos duomenų bazes su tos pačios mašinos įrašu
+3. Patikrinti ar nėra randamas atitikmuo jeigu toje bazėje nėra tokio garso
+4. Patikrinti ar randamas atitikmuo truckCabin vs truckSoundLoop
+5. Patikrinti ar įmanoma aptikti mašinos konkrečios mašinos garsą, duomenų bazėje, kai visos mašinos yra sumergintos į vieną takelį
+6. Pabandyti pridėti noise ir patestuoti iki kokio triukšmo lygio vis dar veikia atpažinimas įprastu atveju
+7. Patikrinti atvirkštinį variantą. 
+8. Pamėginti įvairias šio įrankio konfigūracijas.
