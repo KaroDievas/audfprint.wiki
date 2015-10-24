@@ -10,3 +10,5 @@ Program job was tested with VPS, witch parameters:
 
 For sound tracks manipulation using:
 * Audacity
+
+All tests running with defaults program parameters
