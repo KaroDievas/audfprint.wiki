@@ -10,4 +10,4 @@
 *
 
 *
-* Identifikuoti objektą iš N objektų ir jeigu pavyktų realiu laiku.
+* Identifikuoti objektą iš N objektų ir jeigu pavyktų realiu laiku. Bendram fone bandysim ieškoti tam tikro užsakovo pateikto garso įrašo šablono. Išvardinti kokie yra objektai, kokiu atstumu.
