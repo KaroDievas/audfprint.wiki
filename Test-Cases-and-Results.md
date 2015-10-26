@@ -31,10 +31,7 @@ Stored in databases catalog
 
 | Databases        | Query           | Results              |
 | -------------    |:-------------:  | -----:               |
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
-#################################################################################################
-# Database                    ### Query                        ### Result                       #
-#################################################################################################            
+| DBaudiA4      | right-aligned | $1600 |
+| DBaudiB4      | audiB4.mp3      |   Matched |
+| DBaudiA4 | are neat      |    $1 |
+      
