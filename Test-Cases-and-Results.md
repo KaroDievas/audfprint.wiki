@@ -27,3 +27,8 @@ Stored in databases catalog
 6. Pabandyti pridėti noise ir patestuoti iki kokio triukšmo lygio vis dar veikia atpažinimas įprastu atveju
 7. Patikrinti atvirkštinį variantą. 
 8. Pamėginti įvairias šio įrankio konfigūracijas.
+
+
+#################################################################################################
+# Database                    ### Query                        ### Result                       #
+#################################################################################################            
