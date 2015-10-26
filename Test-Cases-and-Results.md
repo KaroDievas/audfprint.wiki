@@ -29,9 +29,14 @@ Stored in databases catalog
 8. Pamėginti įvairias šio įrankio konfigūracijas.
 
 
-| Databases        | Query           | Results              |
-| -------------    |:-------------:  | -----:               |
-| DBaudiA4      | right-aligned | $1600 |
-| DBaudiB4      | audiB4.mp3      |   Matched |
-| DBaudiA4 | are neat      |    $1 |
+| Databases              | Query           | Results                |
+| -------------          |:-------------:  | -----:                 |
+| DBaudiA4               | audi-a4-2-0-tdi-starting.mp3 | Matched    |
+| DBaudiB4               | audiB4.mp3                   | Matched    |
+| DBkawasakiGpx          | kawasaki.mp3                 | Matched    |
+| DBlandRover            | land-rover-defender.mp3      | Matched    |
+| DBVWTransporter        | volkswagen-transporter.mp3   | Matched    |
+| DBnissanPrimera        | nissan-primera.mp3           | Matched    |
+| DBtruckDrivingCabin    | truck-driving-cabin-noise.mp3 | Matched |
+| DBtrucDrivingSoundLoop | truck-driving-sound-loop.mp3 | Matched |
       
