@@ -39,9 +39,23 @@ Stored in databases catalog
 | DBnissanPrimera        | nissan-primera.mp3            | Matched    |
 | DBtruckDrivingCabin    | truck-driving-cabin-noise.mp3 | Matched |
 | DBtrucDrivingSoundLoop | truck-driving-sound-loop.mp3  | Matched |
-| DBtrucDrivingSoundLoop | truck-driving-cabin-noise.mp3 ||
-| | nissan-primera.mp3 | |
-| | audiB4.mp3 | |
-| | audiB4.mp3 | |
-| | audi-a4-2-0-tdi-starting.mp3 | |
-      
+| DBtrucDrivingSoundLoop | truck-driving-cabin-noise.mp3 | No Match |
+| DBAudiB4-nissanprimera | nissan-primera.mp3 | No match |
+| DBAudiB4-nissanprimera | audiB4.mp3 | No Match |
+| DBaudiB4               | audiB4.mp3 | No Match |
+| DBallCarsInOneTrack | audi-a4-2-0-tdi-starting.mp3 | No Match |
+| DBallCarsInOneTrack | audiB4.mp3 | Matched |
+| DBallCarsInOneTrack | nissan-primera.mp3 | No Match |
+| DBallCarsInOneTrack | kawasaki.mp3 | No Match |
+| DBallCarsInOneTrack | land-rover-defender.mp3 | No Match |
+| DBallCarsInOneTrack | volkswagen-transporter.mp3 | No Match |
+| DBallCars | audi-a4-2-0-tdi-starting.mp3 | Matched |
+| DBallCars | audi-b4.nissan-primera.mp3 | No Match |
+| DBallCars | in_one_track/allCars.mp3 | Matched |
+| DBallCars | .mp3 | No Match |
+| DBallCars | .mp3 | No Match |
+| DBallCars | .mp3 | No Match |
+| DBallCars | .mp3 | No Match |
+
+* DBallCarsInOneTrack - all sound tracks was trimmed to same lenght and merged with audacity. Lenght 5 seconds.
+* DBallCars - all sound tracks was added to same database as join (all car_noise folder)      
