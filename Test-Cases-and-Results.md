@@ -39,4 +39,9 @@ Stored in databases catalog
 | DBnissanPrimera        | nissan-primera.mp3            | Matched    |
 | DBtruckDrivingCabin    | truck-driving-cabin-noise.mp3 | Matched |
 | DBtrucDrivingSoundLoop | truck-driving-sound-loop.mp3  | Matched |
+| DBtrucDrivingSoundLoop | truck-driving-cabin-noise.mp3 ||
+| | nissan-primera.mp3 | |
+| | audiB4.mp3 | |
+| | audiB4.mp3 | |
+| | audi-a4-2-0-tdi-starting.mp3 | |
       
